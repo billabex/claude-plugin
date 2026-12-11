@@ -2,8 +2,7 @@
   "name": "billabex",
   "description": "Billabex plugins for Claude: accounts receivable and B2B payment follow-up.",
   "owner": {
-    "name": "Billabex",
-    "email": "support@billabex.com"
+    "name": "Billabex"
   },
   "plugins": [
     {
